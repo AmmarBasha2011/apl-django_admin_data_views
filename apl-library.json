@@ -1,20 +1,20 @@
 {
-  "name": "django_admin_data_views",
-  "package": "django-admin-data-views",
-  "version": "1.0.0",
-  "title": "مكتبة django_admin_data_views — مكتبة admin_data_views للغة APL للغة APL",
-  "description": "مكتبة admin_data_views للغة APL. كلمات عربية للغة APL تلف حزمة admin_data_views.",
-  "entry": "django_admin_data_views_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-admin-data-views"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_admin_data_views"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_admin_data_views"
+ "name": "django_admin_data_views",
+ "package": "django-admin-data-views",
+ "version": "1.0.0",
+ "title": "مكتبة django_admin_data_views للغة APL",
+ "description": "مكتبة admin_data_views للغة APL. كلمات عربية للغة APL تلف حزمة admin_data_views.",
+ "entry": "django_admin_data_views_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-admin-data-views"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_admin_data_views"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_admin_data_views"
 }
